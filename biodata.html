@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Halaman Biodata | Profil Modern</title>
+    <link rel="stylesheet" type="text/css" href="form.css">
+</head>
+<body>
+    <div class="main-container">
+        <form action="#">
+            <fieldset>
+                <legend>Informasi Biodata Mahasiswa</legend>
+
+                <div class="input-field">
+                    <label>Nama Lengkap</label>
+                    <input type="text" name="nama" placeholder="Contoh: Rangga Fadhilah">
+                </div>
+
+                <div class="input-field">
+                    <label>Alamat Domisili</label>
+                    <input type="text" name="alamat" placeholder="Masukkan alamat lengkap">
+                </div>
+
+                <div class="input-field">
+                    <label>Jenis Kelamin</label>
+                    <div class="flex-row">
+                        <label class="radio-label"><input type="radio" name="jk" value="laki-laki" checked> Laki-Laki</label>
+                        <label class="radio-label"><input type="radio" name="jk" value="perempuan"> Perempuan</label>
+                    </div>
+                </div>
+
+                <div class="input-field">
+                    <label>Keahlian Teknologi</label>
+                    <div class="grid-checks">
+                        <label><input type="checkbox" name="skill"> Web Dev</label>
+                        <label><input type="checkbox" name="skill"> Cyber Security</label>
+                        <label><input type="checkbox" name="skill"> UI/UX Design</label>
+                    </div>
+                </div>
+
+                <div class="input-field">
+                    <label>Kota Asal</label>
+                    <select name="kota">
+                        <option value="Yogyakarta">Yogyakarta</option>
+                        <option value="Semarang">Semarang</option>
+                        <option value="Bandung">Bandung</option>
+                        <option value="Jakarta">Jakarta</option>
+                    </select>
+                </div>
+
+                <div class="input-field">
+                    <label>Tentang Diri Anda</label>
+                    <textarea rows="5" placeholder="Ceritakan sedikit tentang minat IT Anda..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Simpan Data</button>
+            </fieldset>
+        </form>
+
+        <div class="navigation">
+            <a href="index.html" class="home-link"> Kembali ke Beranda</a>
+        </div>
+    </div>
+</body>
+</html>

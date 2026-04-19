@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 550px;
+}
+
+form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+fieldset {
+    border: none;
+}
+
+legend {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    text-align: center;
+    width: 100%;
+}
+
+.input-field {
+    margin-bottom: 18px;
+}
+
+.input-field label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #34495e;
+    margin-bottom: 8px;
+}
+
+input[type="text"], select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #dcdde1;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: all 0.3s;
+}
+
+input[type="text"]:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #2880b9;
+    background-color: #f0f7ff;
+}
+
+.flex-row, .grid-checks {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 5px 0;
+}
+
+.radio-label {
+    font-weight: normal !important;
+    cursor: pointer;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #2880b9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #1a5276;
+    transform: translateY(-2px);
+}
+
+.navigation {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.home-link {
+    text-decoration: none;
+    color: #7f8c8d;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.home-link:hover {
+    color: #2c3e50;
+}
